@@ -1,10 +1,6 @@
-﻿# midia
+[![arckhe-midia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-midia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# midia
 
 Hospedagem de midia publica (video/imagem) para agendamento em redes sociais.
 
@@ -19,10 +15,3 @@ URL publica resultante:
 ```
 https://github.com/linnoff88-dev/arckhe-midia/releases/download/v1/arquivo.mp4
 ```
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
