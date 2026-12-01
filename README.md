@@ -1,8 +1,8 @@
 ﻿# midia
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -17,12 +17,12 @@ gh release upload v1 arquivo.mp4 --repo linnoff88-dev/midia --clobber
 
 URL publica resultante:
 ```
-https://github.com/linnoff88-dev/midia/releases/download/v1/arquivo.mp4
+https://github.com/linnoff88-dev/arckhe-midia/releases/download/v1/arquivo.mp4
 ```
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
