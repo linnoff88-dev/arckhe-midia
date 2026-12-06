@@ -1,4 +1,4 @@
-[![arckhe-midia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-midia/)
+[![arckhe-midia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-midia/guia/)
 
 # midia
 
